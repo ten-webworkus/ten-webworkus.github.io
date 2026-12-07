@@ -295,10 +295,16 @@ footer a{font-weight:900}
 .cp2 .play{background:#8ee6b8}
 .cp3 .play{background:#9fd3f7}
 @media(min-width:720px){.party .card{flex-direction:row}.party .thumb{flex:0 0 55%;aspect-ratio:auto;border-bottom:0;border-right:3px solid var(--ink);background:#050505;display:flex;align-items:center}.party .thumb img{height:auto;object-fit:contain}.party .body{padding:20px 22px}}
-.about{background:#fff;border:3px solid var(--ink);border-radius:20px;box-shadow:6px 7px 0 var(--ink);padding:22px 20px;margin:10px 0 30px;text-align:center}
+.about-toggle{margin:14px auto 0;max-width:560px}
+.about-toggle summary{display:inline-flex;align-items:center;gap:6px;cursor:pointer;list-style:none;background:#fff;border:3px solid var(--ink);border-radius:999px;padding:7px 18px;font-size:14px;font-weight:900;box-shadow:0 3px 0 var(--ink);user-select:none}
+.about-toggle summary::-webkit-details-marker{display:none}
+.about-toggle summary::after{content:"▼";font-size:10px;transition:transform .15s}
+.about-toggle[open] summary::after{transform:rotate(180deg)}
+.about-toggle summary:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+.about{background:#fff;border:3px solid var(--ink);border-radius:20px;box-shadow:6px 7px 0 var(--ink);padding:22px 20px;margin:14px 0 6px;text-align:center}
 .about p{margin:0 0 12px;font-size:15px;line-height:1.9;font-weight:700}
 .about .x{margin:6px 0 0;font-weight:900}
-.hx{display:inline-block;margin-top:14px;font-size:14px;font-weight:900;text-decoration:none;border-bottom:2px solid var(--ink)}
+.hx{display:block;width:fit-content;margin:14px auto 0;font-size:14px;font-weight:900;text-decoration:none;border-bottom:2px solid var(--ink)}
 </style>
 </head>
 <body>
@@ -308,6 +314,15 @@ footer a{font-weight:900}
   <h1>Ten <span>games</span></h1>
   <p class="lead">ワンタップ、連打、指先ひとつ。<br><b>インストール不要</b>で、ブラウザですぐ遊べる<br>ちょっとおかしな<b>無料</b>ミニゲーム集。</p>
   <a class="hx" href="https://x.com/ten_10_game" target="_blank" rel="noopener">新作のお知らせはXで → @ten_10_game</a>
+  <details class="about-toggle">
+    <summary>このサイトについて</summary>
+    <div class="about">
+    <p>はじめまして、Ten gamesです。<br>個人でブラウザゲームを開発しています。<br>「こんなゲームがあったらおもしろいかも」と思いついたものを、ひとつずつ形にしています。</p>
+    <p>どのゲームも<b>無料・インストール不要</b>で、スマホでもPCでもすぐに遊べます。<br>気になるものがあったら、ぜひ気軽に遊んでみてください！</p>
+    <p>新しいゲームの公開やアップデートは、Xでお知らせしています。<br>フォローしてもらえるとうれしいです。</p>
+    <a class="x" href="https://x.com/ten_10_game" target="_blank" rel="noopener">Xでフォローする　@ten_10_game</a>
+    </div>
+  </details>
 </header>
 
 <h2 class="sec"><span>PARTY</span>みんなで遊ぶ</h2>
@@ -429,14 +444,6 @@ footer a{font-weight:900}
     <p>次のゲームをお楽しみに</p>
   </article>
 </main>
-
-<h2 class="sec"><span>ABOUT</span>このサイトについて</h2>
-<section class="about">
-  <p>はじめまして、Ten gamesです。<br>個人でブラウザゲームを開発しています。<br>「こんなゲームがあったらおもしろいかも」と思いついたものを、ひとつずつ形にしています。</p>
-  <p>どのゲームも<b>無料・インストール不要</b>で、スマホでもPCでもすぐに遊べます。<br>気になるものがあったら、ぜひ気軽に遊んでみてください！</p>
-  <p>新しいゲームの公開やアップデートは、Xでお知らせしています。<br>フォローしてもらえるとうれしいです。</p>
-  <a class="x" href="https://x.com/ten_10_game" target="_blank" rel="noopener">Xでフォローする　@ten_10_game</a>
-</section>
 
 <footer>
   © Ten games ／ <a href="https://x.com/ten_10_game" target="_blank" rel="noopener">X @ten_10_game</a>
